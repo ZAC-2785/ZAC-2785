@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Consolas,Menlo,monospace">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#10324a"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern>
+</defs>
+<rect width="900" height="300" rx="18" fill="url(#bg)"/>
+<rect width="900" height="300" rx="18" fill="url(#grid)"/>
+<g stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2" fill="none">
+<path id="l1" d="M70 60L170 150"/><path id="l2" d="M70 240L170 150"/><path id="l3" d="M830 60L730 150"/><path id="l4" d="M830 240L730 150"/><path id="l5" d="M170 150C300 290 600 290 730 150"/>
+</g>
+<g fill="#0b1020" stroke="#22d3ee" stroke-width="3">
+<circle cx="70" cy="60" r="14"/><circle cx="70" cy="240" r="14"/><circle cx="830" cy="60" r="14"/><circle cx="830" cy="240" r="14"/>
+<rect x="146" y="132" width="48" height="36" rx="7"/><rect x="706" y="132" width="48" height="36" rx="7"/>
+</g>
+<g fill="#a78bfa">
+<circle r="6"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
+<circle r="6"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
+<circle r="6"><animateMotion dur="2.3s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
+<circle r="6"><animateMotion dur="2.9s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
+<circle r="7" fill="#34d399"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#l5"/></animateMotion></circle>
+</g>
+<g text-anchor="middle">
+<text x="450" y="125" font-size="46" font-weight="bold" fill="url(#tx)">Hossein Ghaderi</text>
+<text x="450" y="165" font-size="19" fill="#e2e8f0">Computer Engineering Student</text>
+<text x="450" y="196" font-size="15" fill="#34d399">&gt; ping networking-journey<animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></text>
+</g>
+</svg>
